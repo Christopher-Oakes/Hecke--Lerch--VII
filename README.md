@@ -1,0 +1,1 @@
+# Hecke--Lerch--VII
